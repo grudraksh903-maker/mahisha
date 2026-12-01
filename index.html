@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahisha by Disha | Boutique Dresses</title>
+<meta name="description" content="Handcrafted boutique dresses and custom designs by Disha.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#4fb6ea;--deep:#14304a;--ink:#1b2a38;--mist:#eef7fc;--lilac:#e9e4f7;--line:#d5e3ee;--muted:#5d7080;--h:"Cormorant Garamond",Georgia,serif;--b:"Jost",Arial,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--b);color:var(--ink);background:#fff;line-height:1.5;padding-bottom:70px}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+[hidden]{display:none!important}
+.w{max-width:1080px;margin:0 auto;padding:0 16px}
+.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.top .w{display:flex;align-items:center;gap:14px;height:58px}
+.brand{display:flex;align-items:center;gap:8px;font-family:var(--h);font-size:1.6rem;font-weight:700;color:var(--deep);text-decoration:none}
+.brand svg{width:30px;height:30px}
+.sbox{flex:1;max-width:420px;margin-left:auto}
+.sbox input{width:100%;padding:9px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--mist);font:400 .95rem var(--b)}
+.dnav{display:none;gap:18px}
+.dnav a{color:var(--deep);text-decoration:none;font-weight:500}
+.dnav a.on{color:var(--sky)}
+.bnav{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;background:#fff;border-top:1px solid var(--line)}
+.bnav a{flex:1;text-align:center;padding:10px 0 12px;font:500 .8rem var(--b);color:var(--muted);text-decoration:none}
+.bnav a.on{color:var(--sky)}
+.bnav b{display:block;font-size:1.3rem;line-height:1.2}
+@media(min-width:760px){.bnav{display:none}.dnav{display:flex}body{padding-bottom:0}}
+.hero{background:linear-gradient(120deg,var(--mist),var(--lilac));overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:10px;padding-top:28px;padding-bottom:36px}
+h1{font-family:var(--h);font-size:clamp(2.4rem,8vw,4.6rem);line-height:.98;color:var(--deep)}
+.hero p{max-width:38ch;margin:14px 0 20px;color:var(--muted)}
+.flower{width:min(100%,300px);justify-self:center;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.flower{animation:none}.btn{transition:none}}
+@media(max-width:600px){.hero .w{grid-template-columns:1fr}.flower{width:150px;order:-1}}
+.btn{display:inline-block;background:var(--deep);color:#fff;font:500 1rem var(--b);padding:12px 24px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{background:var(--sky);transform:translateY(-2px)}
+.btn.o{background:transparent;color:var(--deep);border:2px solid var(--deep);margin-left:6px}
+.btn.o:hover{color:#fff}
+.btn.sm{padding:8px 16px;font-size:.88rem}
+.btn.full{width:100%;padding:14px}
+section{padding:28px 0}
+h2{font-family:var(--h);font-size:clamp(1.8rem,5vw,2.5rem);color:var(--deep);margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:18px}
+.strip{display:flex;gap:16px;overflow-x:auto;padding:4px 0 10px}
+.cat{flex:none;width:76px;text-align:center;background:none;border:0;cursor:pointer;font:500 .8rem var(--b);color:var(--deep)}
+.cat i{display:grid;place-items:center;width:64px;height:64px;margin:0 auto 6px;border-radius:50%;background:var(--lilac);font:700 1.6rem var(--h);font-style:normal}
+.row{display:flex;justify-content:space-between;align-items:baseline}
+.row a{color:var(--sky);font-weight:500;text-decoration:none}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.chips{display:flex;gap:8px;overflow-x:auto;flex:1}
+.chip{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 15px;font:500 .88rem var(--b);cursor:pointer;color:var(--deep)}
+.chip.on{background:var(--sky);border-color:var(--sky);color:#fff}
+select,input,textarea{font:400 1rem var(--b);padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;width:100%}
+.tools select{width:auto}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:620px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:900px){.grid{grid-template-columns:repeat(4,1fr);gap:20px}}
+.card{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 12px 28px rgba(20,48,74,.14);transform:translateY(-4px)}
+.card img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:var(--mist)}
+.info{padding:10px 12px 12px}
+.info h3{font:500 .95rem var(--b);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.price{font-family:var(--h);font-size:1.4rem;font-weight:700;color:var(--deep)}
+.empty{color:var(--muted);grid-column:1/-1}
+.promo{background:var(--deep);color:#fff;border-radius:16px;padding:26px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.promo h2{color:#fff;margin:0}
+.promo p{color:#c9d9e6}
+.promo .btn{background:var(--sky)}
+form{display:grid;gap:12px;max-width:520px}
+label{font-size:.9rem;font-weight:500;display:grid;gap:4px}
+.msg{font-weight:500;color:#1c7c4a}
+.err{color:#c0392b}
+.pd{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+@media(max-width:700px){.pd{grid-template-columns:1fr}}
+.pd img{width:100%;border-radius:14px;max-height:560px;object-fit:cover}
+.back{display:inline-block;margin-bottom:14px;color:var(--sky);font-weight:500;text-decoration:none}
+.sizes{display:flex;gap:8px;flex-wrap:wrap}
+.sz input{position:absolute;opacity:0;width:0}
+.sz span{display:block;min-width:46px;text-align:center;padding:9px 12px;border:1.5px solid var(--line);border-radius:10px;cursor:pointer}
+.sz input:checked+span{background:var(--deep);border-color:var(--deep);color:#fff}
+.sz input:focus-visible+span{outline:3px solid var(--sky)}
+.tabs{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap}
+.panel{max-width:620px}
+.ord,.mine{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px;font-size:.92rem}
+.ord>div,.mine>div{flex:1}
+.ord img,.mine img{width:60px;height:76px;object-fit:cover;border-radius:8px}
+.tag{background:var(--lilac);border-radius:999px;padding:1px 10px;font-size:.75rem}
+.lk{background:none;border:0;color:var(--sky);font:500 .88rem var(--b);cursor:pointer;margin-right:10px;padding:0}
+.lk.d{color:#c0392b}
+.fab{position:fixed;right:18px;bottom:84px;z-index:6;width:58px;height:58px;border-radius:50%;background:var(--sky);color:#fff;font:500 2rem/58px var(--b);text-align:center;text-decoration:none;box-shadow:0 8px 20px rgba(20,48,74,.3)}
+.warn{background:#fff3cd;padding:10px 16px;text-align:center;font-size:.9rem}
+footer{padding:22px 0;text-align:center;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="warn" id="warn" hidden>Setup pending: paste your Firebase details in the CONFIG section of this file.</div>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="fl" viewBox="-50 -50 100 100"><g fill="none" stroke="#4fb6ea" stroke-width="4">
+<ellipse cx="0" cy="-24" rx="9" ry="20"/><ellipse cx="0" cy="-24" rx="9" ry="20" transform="rotate(45)"/><ellipse cx="0" cy="-24" rx="9" ry="20" transform="rotate(90)"/><ellipse cx="0" cy="-24" rx="9" ry="20" transform="rotate(135)"/><ellipse cx="0" cy="-24" rx="9" ry="20" transform="rotate(180)"/><ellipse cx="0" cy="-24" rx="9" ry="20" transform="rotate(225)"/><ellipse cx="0" cy="-24" rx="9" ry="20" transform="rotate(270)"/><ellipse cx="0" cy="-24" rx="9" ry="20" transform="rotate(315)"/></g></symbol>
+</defs></svg>
+
+<header class="top"><div class="w">
+<a class="brand" href="#home"><svg><use href="#fl"/></svg>Mahisha</a>
+<nav class="dnav" aria-label="Main"><a href="#home" data-n="home">Home</a><a href="#shop" data-n="shop">Shop</a><a href="#custom" data-n="custom">Custom design</a><a href="#owner" data-n="owner">Owner</a></nav>
+<div class="sbox"><input id="q" type="search" placeholder="Search dresses" aria-label="Search dresses"></div>
+</div></header>
+
+<main>
+<!-- HOME -->
+<div class="view" id="v-home">
+<div class="hero"><div class="w">
+<div><h1>Mahisha<br>by Disha</h1>
+<p>Handcrafted boutique dresses, stitched with care and made to fit you.</p>
+<a class="btn" href="#shop">Shop dresses</a><a class="btn o" href="#custom">Custom design</a></div>
+<svg class="flower" viewBox="-50 -50 100 100"><use href="#fl"/></svg>
+</div></div>
+<section><div class="w">
+<h2>Shop by category</h2>
+<div class="strip" id="cats"></div>
+</div></section>
+<section><div class="w">
+<div class="row"><h2>New arrivals</h2><a href="#shop">View all</a></div>
+<div class="grid" id="newGrid"></div>
+</div></section>
+<section><div class="w"><div class="promo">
+<div><h2>Have your own design?</h2><p>Share a photo and measurements. We will stitch it for you.</p></div>
+<a class="btn" href="#custom">Order a custom dress</a>
+</div></div></section>
+</div>
+
+<!-- SHOP -->
+<div class="view" id="v-shop" hidden><section><div class="w">
+<h2>Our collection</h2>
+<div class="tools"><div class="chips" id="chips"></div>
+<select id="sort" aria-label="Sort"><option value="new">Newest first</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option></select></div>
+<div class="grid" id="grid"></div>
+</div></section></div>
+
+<!-- DRESS DETAIL -->
+<div class="view" id="v-dress" hidden><section><div class="w">
+<a class="back" href="#shop">&larr; Back to shop</a>
+<div id="dressBody"></div>
+</div></section></div>
+
+<!-- CUSTOM -->
+<div class="view" id="v-custom" hidden><section><div class="w">
+<h2>Get a custom dress</h2>
+<p class="sub">Share a photo or idea and your measurements. We will call you to confirm the details and price.</p>
+<form id="cf">
+<label>Your name<input name="name" required></label>
+<label>Phone number<input name="phone" type="tel" inputmode="tel" required></label>
+<label>Size or measurements<input name="size" placeholder="e.g. M, or bust 36, waist 30, length 44" required></label>
+<label>Describe your design<textarea name="notes" rows="3" required></textarea></label>
+<label>Reference photo (optional)<input name="photo" type="file" accept="image/*"></label>
+<button class="btn" type="submit">Send request</button>
+<p id="cmsg" role="status"></p>
+</form>
+</div></section></div>
+
+<!-- OWNER -->
+<div class="view" id="v-owner" hidden><section><div class="w">
+<div id="loginBox">
+<h2>Owner login</h2>
+<p class="sub">Only the owner can add or delete dresses.</p>
+<form id="lf">
+<label>ID (email)<input name="email" type="email" required autocomplete="username"></label>
+<label>Password<input name="pw" type="password" required autocomplete="current-password"></label>
+<button class="btn" type="submit">Log in</button>
+<p id="lmsg" class="err" role="alert"></p>
+</form>
+</div>
+
+<div id="dash" hidden>
+<div class="row"><h2>Owner panel</h2><button class="lk d" id="logout">Log out</button></div>
+<div class="tabs">
+<button class="chip on" data-tab="add">Add dress</button>
+<button class="chip" data-tab="mine">My dresses</button>
+<button class="chip" data-tab="ord">Orders</button>
+</div>
+<div class="panel" id="p-add">
+<form id="af">
+<label>Dress photo<input name="photo" type="file" accept="image/*" required></label>
+<label>Dress name<input name="name" required></label>
+<label>Price (₹)<input name="price" type="number" min="0" required></label>
+<label>Category<input name="category" placeholder="e.g. Kurti, Gown, Lehenga"></label>
+<button class="btn" type="submit">Add dress</button>
+<p id="amsg" role="status"></p>
+</form>
+</div>
+<div class="panel" id="p-mine" hidden></div>
+<div class="panel" id="p-ord" hidden></div>
+</div>
+</div></section></div>
+</main>
+
+<a class="fab" id="fab" href="#owner" hidden aria-label="Add a dress">+</a>
+<footer>&copy; 2026 Mahisha by Disha</footer>
+
+<nav class="bnav" aria-label="Main">
+<a href="#home" data-n="home"><b>&#8962;</b>Home</a>
+<a href="#shop" data-n="shop"><b>&#9638;</b>Shop</a>
+<a href="#custom" data-n="custom"><b>&#9998;</b>Custom</a>
+<a href="#owner" data-n="owner"><b>&#9881;</b>Owner</a>
+</nav>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+/* ===== CONFIG: paste your Firebase details here ===== */
+const firebaseConfig={apiKey:"AIzaSyBbiilsPYBsIconh8zH25Kc9p0CNiwhI3s",authDomain:"mahisha-butique.firebaseapp.com",projectId:"mahisha-butique",appId:"1:289733689697:web:9992bac556734978ef8520"};
+/* ==================================================== */
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const wa=p=>{p=String(p).replace(/\D/g,'');return p.length===10?'91'+p:p};
+const stamp=()=>firebase.firestore.FieldValue.serverTimestamp();
+let dresses=[],orders=[],cat='All',sort='new',term='',isOwner=false,unsubO=null;
+
+if(firebaseConfig.apiKey.startsWith('PASTE'))$('warn').hidden=false;
+firebase.initializeApp(firebaseConfig);
+const db=firebase.firestore(),auth=firebase.auth();
+
+function compress(file){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>{const i=new Image();i.onload=()=>{const k=Math.min(1,800/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*k;c.height=i.height*k;c.getContext('2d').drawImage(i,0,0,c.width,c.height);res(c.toDataURL('image/jpeg',.72))};i.onerror=rej;i.src=r.result};r.onerror=rej;r.readAsDataURL(file)})}
+
+const card=d=>`<a class="card" href="#dress/${d.id}"><img src="${d.img}" alt="${esc(d.name)}" loading="lazy"><div class="info"><h3>${esc(d.name)}</h3><p class="price">₹${esc(d.price)}</p></div></a>`;
+const none='<p class="empty">No dresses found. New designs are coming soon.</p>';
+
+function drawShop(){
+  const cats=['All',...new Set(dresses.map(d=>d.category).filter(Boolean))];
+  $('chips').innerHTML=cats.map(c=>`<button class="chip ${c===cat?'on':''}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+  $('cats').innerHTML=cats.slice(1).map(c=>`<button class="cat" data-c="${esc(c)}"><i>${esc(c[0].toUpperCase())}</i>${esc(c)}</button>`).join('')||'<p class="empty">Categories will appear here.</p>';
+  let l=dresses.filter(d=>(cat==='All'||d.category===cat)&&(!term||(d.name+' '+(d.category||'')).toLowerCase().includes(term)));
+  if(sort==='lo')l=[...l].sort((a,b)=>a.price-b.price);if(sort==='hi')l=[...l].sort((a,b)=>b.price-a.price);
+  $('grid').innerHTML=l.length?l.map(card).join(''):none;
+  $('newGrid').innerHTML=dresses.length?dresses.slice(0,8).map(card).join(''):none;
+  drawMine();
+}
+
+function drawMine(){
+  $('p-mine').innerHTML=dresses.length?dresses.map(d=>`<div class="mine"><img src="${d.img}" alt=""><div><b>${esc(d.name)}</b><br>₹${esc(d.price)} · ${esc(d.category||'No category')}<br><button class="lk" data-edit="${d.id}">Edit price</button><button class="lk d" data-del="${d.id}">Delete</button></div></div>`).join(''):'<p class="empty">No dresses added yet.</p>';
+}
+
+function drawOrders(){
+  $('p-ord').innerHTML=orders.length?orders.map(o=>`<div class="ord"><div><b>${esc(o.name)}</b> <span class="tag">${o.type==='custom'?'Custom design':'Order'}</span><br>${o.dress?esc(o.dress)+' · ₹'+esc(o.price)+'<br>':''}Size: ${esc(o.size)}<br>${o.address?'Address: '+esc(o.address)+'<br>':''}${o.notes?esc(o.notes)+'<br>':''}<a href="tel:${esc(o.phone)}">${esc(o.phone)}</a> · <a href="https://wa.me/${wa(o.phone)}" target="_blank" rel="noopener">WhatsApp</a><br><small>${o.created?o.created.toDate().toLocaleString():''}</small><br><button class="lk d" data-delo="${o.id}">Delete</button></div>${o.img?`<img src="${o.img}" alt="Reference photo">`:''}</div>`).join(''):'<p class="empty">No orders yet.</p>';
+}
+
+function drawDress(id){
+  const d=dresses.find(x=>x.id===id),b=$('dressBody');
+  if(!d){b.innerHTML='<p class="empty">Dress not found.</p>';return}
+  b.innerHTML=`<div class="pd"><img src="${d.img}" alt="${esc(d.name)}"><div><h2>${esc(d.name)}</h2><p class="price">₹${esc(d.price)}</p><p class="sub">${esc(d.category||'')}</p>
+  <form id="of"><div><b>Select size</b><div class="sizes" style="margin-top:8px">${['XS','S','M','L','XL','XXL'].map((s,i)=>`<label class="sz"><input type="radio" name="size" value="${s}" ${i==2?'checked':''}><span>${s}</span></label>`).join('')}<label class="sz"><input type="radio" name="size" value="Custom measurements"><span>Custom</span></label></div></div>
+  <label>Your name<input name="name" required></label><label>Phone number<input name="phone" type="tel" inputmode="tel" required></label>
+  <label>Notes (optional)<textarea name="notes" rows="2" placeholder="Colour, length, measurements, etc."></textarea></label>
+  <label>Address / city<input name="address" required></label><button class="btn full" type="submit">Buy now</button><p id="omsg" role="status"></p></form></div></div>`;
+  $('of').onsubmit=async ev=>{
+    ev.preventDefault();const f=new FormData(ev.target);
+    try{await db.collection('orders').add({type:'order',dress:d.name,price:d.price,address:f.get('address'),size:f.get('size'),name:f.get('name'),phone:f.get('phone'),notes:f.get('notes'),created:stamp()});
+      ev.target.reset();$('omsg').className='msg';$('omsg').textContent='Thank you! Your order has been sent. We will contact you soon.'}
+    catch{$('omsg').className='err';$('omsg').textContent='Something went wrong. Please try again.'}
+  };
+}
+
+function updFab(){$('fab').hidden=!(isOwner&&location.hash.slice(1).split('/')[0]==='shop')}
+function route(){
+  const [v,arg]=(location.hash.slice(1)||'home').split('/');
+  const name=['home','shop','dress','custom','owner'].includes(v)?v:'home';
+  document.querySelectorAll('.view').forEach(e=>e.hidden=e.id!=='v-'+name);
+  document.querySelectorAll('[data-n]').forEach(a=>a.classList.toggle('on',a.dataset.n===(name==='dress'?'shop':name)));
+  if(name==='dress')drawDress(arg);
+  updFab();
+  scrollTo(0,0);
+}
+addEventListener('hashchange',route);
+
+db.collection('dresses').orderBy('created','desc').onSnapshot(s=>{dresses=s.docs.map(d=>({id:d.id,...d.data()}));drawShop();if(location.hash.startsWith('#dress/')&&!$('of'))route()},()=>{$('grid').innerHTML='<p class="empty">Could not load dresses right now.</p>'});
+
+auth.onAuthStateChanged(u=>{
+  isOwner=!!u;$('loginBox').hidden=isOwner;$('dash').hidden=!isOwner;updFab();
+  if(unsubO){unsubO();unsubO=null}
+  if(u)unsubO=db.collection('orders').orderBy('created','desc').onSnapshot(s=>{orders=s.docs.map(d=>({id:d.id,...d.data()}));drawOrders()});
+});
+
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.c){cat=t.dataset.c;drawShop();location.hash='shop'}
+  else if(t.dataset.tab){document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('on',b===t));['add','mine','ord'].forEach(k=>$('p-'+k).hidden=k!==t.dataset.tab)}
+  else if(t.dataset.del){if(confirm('Delete this dress?'))db.collection('dresses').doc(t.dataset.del).delete()}
+  else if(t.dataset.edit){const p=prompt('New price in ₹');if(p&&!isNaN(p))db.collection('dresses').doc(t.dataset.edit).update({price:Number(p)})}
+  else if(t.dataset.delo){if(confirm('Delete this order?'))db.collection('orders').doc(t.dataset.delo).delete()}
+  else if(t.id==='logout')auth.signOut();
+});
+
+$('q').oninput=e=>{term=e.target.value.trim().toLowerCase();cat='All';drawShop();if(term&&location.hash!=='#shop')location.hash='shop'};
+$('sort').onchange=e=>{sort=e.target.value;drawShop()};
+
+$('cf').onsubmit=async ev=>{
+  ev.preventDefault();const f=new FormData(ev.target),f
